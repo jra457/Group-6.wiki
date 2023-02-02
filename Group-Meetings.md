@@ -6,3 +6,7 @@
 
 We began work on the SRS design document, assigning roles within the document, deciding on languages and plans for the website, and planning out future meetings and group decisions on the program roadmap as a whole.
 
+## February 2, 12:30pm-1:45pm
+
+We continued work on the SRS document, completing the 'System Features' portion of the document and coining the original name 'Knockoff King.' 
+
