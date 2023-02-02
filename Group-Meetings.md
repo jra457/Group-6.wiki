@@ -1,8 +1,6 @@
 # This Wiki documents group meeting dates, times, and topics.
 
 
-***
-
 
 ## January 31 6:30pm-8:20pm
 
