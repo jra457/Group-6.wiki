@@ -1,1 +1,10 @@
-This Wiki documents group meeting dates, times, and topics.
+# This Wiki documents group meeting dates, times, and topics.
+
+
+***
+
+
+## January 31 6:30pm-8:20pm
+
+We began work on the SRS design document, assigning roles within the document, deciding on languages and plans for the website, and planning out future meetings and group decisions on the program roadmap as a whole.
+
