@@ -8,3 +8,5 @@
 * As a customer, I want to edit my user information, so that I can change my username and password.
 ## Seller User Stories
 * As a seller, 
+## Admin User Stories
+* As an admin, 
