@@ -12,4 +12,4 @@ We continued work on the SRS document, completing the 'System Features' portion 
 
 ## February 7, 6:30PM-8:20PM
 
-We finalized Version 1 of the SRS document, and continued work on the ReadMe document.
+We finalized Version 1 of the SRS document, and we completed the ReadMe document. Most of the requirements for Sprint 1 are now complete.
