@@ -21,5 +21,6 @@
 ## Admin User Stories
 | ID              | Title      | User Story               |
 | --------------- | -------    | -------------------      |
-| C1 |  |  |
-| C1 |  |  |
+| C1 | Approving/Blocking User Accounts | As an admin, I want to be able to approve/block user accounts, so that I can remove unwanted users from the site. |
+| C2 | Approving/Removing Products | As an admin, I want to be able to approve/remove a seller's products, so that I can remove unwanted products from the site. |
+| C3 | Overseeing User Actions | As an admin, I want to oversee user actions (such as checking out), so that I can know when a user is committing an unwanted action. |
