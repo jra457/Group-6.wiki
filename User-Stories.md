@@ -13,9 +13,10 @@
 | ID              | Title      | User Story               |
 | --------------- | -------    | -------------------      |
 | B1 | Posting Products | As a seller, I want to be able to post products to my page. |
-| B2 | Receiving Payments | As a seller, I want to be able to receive payments for my products from customers. |
-| B3 | Setting Prices | As a seller, I want to be able to set and edit the prices for my products. |
-| B4 | | As a seller,
+| B2 | Removing Products | As a seller, I want to be able to remove products from my page. |
+| B3 | Receiving Payments | As a seller, I want to be able to receive payments for my products from customers. |
+| B4 | Setting Prices | As a seller, I want to be able to set and edit the prices for my products. |
+| B5 | Setting Stock Numbers | As a seller, I want to be able to edit the amount of a product that is currently in stock. |
 
 ## Admin User Stories
 * As an admin, 
