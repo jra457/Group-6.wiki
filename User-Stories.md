@@ -19,4 +19,7 @@
 | B5 | Setting Stock Numbers | As a seller, I want to be able to edit the amount of a product that is currently in stock. |
 
 ## Admin User Stories
-* As an admin, 
+| ID              | Title      | User Story               |
+| --------------- | -------    | -------------------      |
+| C1 |  |  |
+| C1 |  |  |
