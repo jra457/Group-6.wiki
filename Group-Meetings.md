@@ -10,3 +10,6 @@ We began work on the SRS design document, assigning roles within the document, d
 
 We continued work on the SRS document, completing the 'System Features' portion of the document and coining the original name 'Knockoff King.' 
 
+## February 7, 6:30PM-8:20PM
+
+We finalized Version 1 of the SRS document, and continued work on the ReadMe document.
