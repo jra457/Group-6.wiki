@@ -20,4 +20,4 @@
 
 ### Seller Sequence Diagrams
 
-###Admin Sequence Diagrams
+### Admin Sequence Diagrams
