@@ -14,3 +14,10 @@
 
 ![Admin Use Case Diagram](https://i.imgur.com/ber262p.png)
 
+## Sequence Diagrams
+
+### Customer Sequence Diagrams
+
+### Seller Sequence Diagrams
+
+###Admin Sequence Diagrams
