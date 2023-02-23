@@ -21,3 +21,7 @@ We worked on user story use cases and their documentation.
 ## February 21, 6:30PM-8:20PM
 
 We worked on use case diagrams, UML class diagrams, UML sequence diagrams, and UML state diagrams.
+
+## February 23, 12:30PM-1:45PM
+
+We worked on use case diagrams, UML class diagrams, UML sequence diagrams, and UML state diagrams.
