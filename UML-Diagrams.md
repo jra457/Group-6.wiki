@@ -4,13 +4,13 @@
 
 ### Customer Use Case Diagram
 
-![Customer Use Case Diagram](https://imgur.com/BOYHZHI)
+![Customer Use Case Diagram](https://i.imgur.com/BOYHZHI.png)
 
 ### Seller Use Case Diagram
 
-![Seller Use Case Diagram](https://imgur.com/KE5vhaJ)
+![Seller Use Case Diagram](https://i.imgur.com/KE5vhaJ.png)
 
 ### Admin Use Case Diagram
 
-![Admin Use Case Diagram](https://imgur.com/ber262p)
+![Admin Use Case Diagram](https://i.imgur.com/ber262p.png)
 
