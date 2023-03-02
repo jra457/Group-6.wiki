@@ -50,7 +50,7 @@ B1
 
 B2
 
-![Seller Sequence Diagram B2](https://imgur.com/69Y6NTh.png)
+![Seller Sequence Diagram B2](https://imgur.com/Wv3L1tC.png)
 
 B3
 
@@ -61,3 +61,15 @@ B4
 ![Seller Sequence Diagram B4](https://imgur.com/RsATjEj.png)
 
 ### Admin Sequence Diagrams
+
+C1
+
+![Seller Sequence Diagram C1](https://imgur.com/GW52otJ.png)
+
+C2
+
+![Seller Sequence Diagram C2](https://imgur.com/R51VOjE.png)
+
+C3
+
+![Seller Sequence Diagram C3](https://imgur.com/KNIwVjA.png)
