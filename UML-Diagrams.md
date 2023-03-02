@@ -18,6 +18,8 @@
 
 ### Customer Sequence Diagrams
 
+![Customer Sequence Diagram A1](https://imgur.com/evdSQZd.png)
+
 ### Seller Sequence Diagrams
 
 ### Admin Sequence Diagrams
