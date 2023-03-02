@@ -44,4 +44,20 @@ A6
 
 ### Seller Sequence Diagrams
 
+B1
+
+![Seller Sequence Diagram B1](https://imgur.com/FX7tfpK.png)
+
+B2
+
+![Seller Sequence Diagram B2](https://imgur.com/69Y6NTh.png)
+
+B3
+
+![Seller Sequence Diagram B3](https://imgur.com/C7tNDTc.png)
+
+B4
+
+![Seller Sequence Diagram B4](https://imgur.com/RsATjEj.png)
+
 ### Admin Sequence Diagrams
