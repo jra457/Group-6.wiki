@@ -18,27 +18,27 @@
 
 ### Customer Sequence Diagrams
 
-####A1
+A1
 
 ![Customer Sequence Diagram A1](https://imgur.com/evdSQZd.png)
 
-####A2
+A2
 
 ![Customer Sequence Diagram A2](https://imgur.com/TxMheEH.png)
 
-####A3
+A3
 
 ![Customer Sequence Diagram A3](https://imgur.com/EvvcwmH.png)
 
-####A4
+A4
 
 ![Customer Sequence Diagram A4](https://imgur.com/k3RFfPX.png)
 
-####A5
+A5
 
 ![Customer Sequence Diagram A5](https://imgur.com/EF8H1Hm.png)
 
-####A6
+A6
 
 ![Customer Sequence Diagram A6](https://imgur.com/r5dKnob.png)
 
