@@ -3,25 +3,38 @@
 
 **A1 - Account Creation:** As a customer, I want to create an account, so that I can use the site.  
 #### Task Breakdown:
-1. Create an account database.
-2. Design the database to include a number of fields needed for each user, including username and password.
-3. When a user selects the 'Create Account' option from the site, they will be prompted to complete a number of answer fields relating to the user's information. Populate the database with the user's information.
+1. Prompt the user to fill in data for a new account.
+2. If the data is both valid AND not already present in the database, create the account (populate database with new information).
+3. Display success to the user and prompt them to log in.
 
 **A2 - Log-in/Log-out:** As a customer, I want to be able to log-out and log-in of the site, so that I am not always logged in.  
 #### Task Breakdown: 
-1. Prompt the user for their password.
-2. If the password matches, then allow the user to continue to the site.
+1. Prompt the user for their information (account name and password).
+2. If the data is a valid pair, then allow the user to continue to the site.
 
 **A3 - Shopping Cart:** As a customer, I want to add items to my shopping cart, so that I can review what I am ordering and checkout.  
+#### Task Breakdown: 
+1. Prompt the user to login.
+2. If the login is successful, continue to the site.
+3. User requests to access cart.
+4. User requests to add an item.
+5. Request the item identifier.
+6. If the item identifier is valid, add the item to the cart. Otherwise, display an error to the user and request that the user enter a new value or abort.
+
+**A4 - 'Save for Later:'** As a customer, I want to be able to save items for later, so that I can easily see which items I want without having those items in my shopping cart.
 #### Task Breakdown: 
 1. 
 2. 
 
-**A4 - 'Save for Later:'** As a customer, I want to be able to save items for later, so that I can easily see which items I want without having those items in my shopping cart.  
-
-**A5 - Saving Items:** As a customer, I want to have the items in my shopping cart and 'save for later' be saved, so that I can log-out and still be able to see what items were in my shopping cart.  
+**A5 - Saving Items:** As a customer, I want to have the items in my shopping cart and 'save for later' be saved, so that I can log-out and still be able to see what items were in my shopping cart. 
+#### Task Breakdown: 
+1. 
+2. 
 
 **A6 - Editing User Information:** As a customer, I want to edit my user information, so that I can change my username and password.  
+#### Task Breakdown: 
+1. 
+2. 
 
 ## Seller User Stories
 | ID              | Title      | User Story               |
