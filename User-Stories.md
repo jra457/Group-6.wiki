@@ -65,35 +65,74 @@
 #### Task Breakdown: 
 1. Prompt the user to login.
 2. If the login is successful, continue to the site.
+3. User requests to edit their catalogue.
+4. Return user catalogue data.
+5. User adds a new item.
+6. If the new item is valid (valid information and all necessary fields filled), display success to the user and add the item to their catalogue. Otherwise, display an error to the user and return them to the add item page, with a message stating what data needs to be fixed/added.
+7. User removes an item.
+8. If the item is valid (exists), display success to the user and remove the item from their catalogue. Otherwise, display an error to the user and return them to the remove item page, with a message stating what data needs to be fixed/added.
+
 
 **B2 - Receiving Payments:** As a seller, I want to be able to receive payments for my products from customers.
 #### Task Breakdown: 
 1. Prompt the user to login.
 2. If the login is successful, continue to the site.
+3. Customer purchases items in shopping cart.
+4. Customer provides payment information.
+5. Transaction information and payment information is passed to the seller database.
+6. The payment for the transaction is processed.
+7. Funds are transferred to the seller.
 
 **B3 - Setting Prices:** As a seller, I want to be able to set and edit the prices for my prices.
 #### Task Breakdown: 
 1. Prompt the user to login.
 2. If the login is successful, continue to the site.
+3. User requests to edit their catalogue.
+4. Return user catalogue data.
+5. User chooses to edit a catalogue item.
+6. If the item exists, take the user to the item's page. Otherwise, display an error to the user.
+7. User edits item price.
+8. If action is successful, display success to the user. Otherwise, display an error to the user.
 
 **B4 - Setting Stock Numbers:** As a seller, I want to be able to edit the amount of a product that is currently in stock.
 #### Task Breakdown: 
 1. Prompt the user to login.
 2. If the login is successful, continue to the site.
+3. User requests to edit their catalogue.
+4. Return user catalogue data.
+5. User chooses to edit a catalogue item.
+6. If the item exists, take the user to the item's page. Otherwise, display an error to the user.
+7. User edits item stock.
+8. If action is successful, display success to the user. Otherwise, display an error to the user.
 
 ## Admin User Stories
 
 **C1 - Approving/Blocking User Accounts:** As an admin, I want to be able to approve/block user accounts, so that I can remove unwanted users from the site.
 #### Task Breakdown: 
-1. Prompt the user to login.
+1. Prompt the admin to login.
 2. If the login is successful, continue to the site.
+3. Admin requests to review a user.
+4. Request data of user to review.
+5. If user data is valid, navigate the admin to the user's information page. Otherwise, display an error to the admin and prompt the admin to either change the provided information or abort.
+6. Admin requests to block user.
+7. If action is successful, display success to the admin. Otherwise, display an error to the admin.
 
 **C2 - Approving/Removing Products:** As an admin, I want to be able to approve/remove a seller's products, so that I can remove unwanted products from the site.
 #### Task Breakdown: 
-1. Prompt the user to login.
+1. Prompt the admin to login.
 2. If the login is successful, continue to the site. 
+3. Admin requests to review a seller catalogue.
+4. Request data of seller catalogue to review.
+5. If seller catalogue data is valid, navigate the admin to the user's information page. Otherwise, display an error to the admin and prompt the admin to either change the provided information or abort.
+6. Admin requests to remove item from catalogue.
+7. If item is valid (exists), remove the item from the catalogue and display success to the admin. Otherwise, display an error to the admin.
 
 **C3 - Overseeing User Actions:** As an admin, I want to oversee user actions (such as checking out), so that I can know when a user is committing an unwanted action.
 #### Task Breakdown: 
-1. Prompt the user to login.
+1. Prompt the admin to login.
 2. If the login is successful, continue to the site.
+3. Admin requests to review a user.
+4. Request data of user to review.
+5. If user data is valid, navigate the admin to the user's information page. Otherwise, display an error to the admin and prompt the admin to either change the provided information or abort.
+6. Admin requests to view user activity.
+7. If action is successful, display the user's activity to the admin. Otherwise, display an error to the admin.
