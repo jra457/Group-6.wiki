@@ -32,25 +32,7 @@ Task Breakdown:
 5. User requests to save the item.
 6. If the action processes successfully, display success to the user. Otherwise, display an error to the user.
 
-**A5 - Saving Items:** As a customer, I want to have the items in my shopping cart and 'save for later' be saved, so that I can log-out and still be able to see what items were in my shopping cart. 
-
-Task Breakdown:
-1. User requests to access cart.
-2. User requests to add an item.
-3. Request the item identifier.
-4. If the item identifier is valid, add the item to the cart. Otherwise, display an error to the user and request that the user enter a new value or abort.
-5. User requests to save the cart.
-6. If the action is successful, display success to the user. Otherwise, display an error to the user.
-7. User requests to view items.
-8. Return the item catalogues from the product database.
-9. User requests to view an item.
-10. If the item exists, return the item data. Otherwise, display an error to the user.
-11. User requests to save the item.
-12. If the action processes successfully, display success to the user. Otherwise, display an error to the user.
-13. User requests to save the saved items list.
-14. If the action is successful, display success to the user. Otherwise, display an error to the user.
-
-**A6 - Editing User Information:** As a customer, I want to edit my user information, so that I can change my username and password.  
+**A5 - Editing User Information:** As a customer, I want to edit my user information, so that I can change my username and password.  
 Task Breakdown:
 
 1. User requests to edit account information.
