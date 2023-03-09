@@ -36,10 +36,6 @@ A4
 
 A5
 
-![Customer Sequence Diagram A5](https://imgur.com/EF8H1Hm.png)
-
-A6
-
 ![Customer Sequence Diagram A6](https://imgur.com/r5dKnob.png)
 
 ### Seller Sequence Diagrams
@@ -73,3 +69,7 @@ C2
 C3
 
 ![Seller Sequence Diagram C3](https://imgur.com/KNIwVjA.png)
+
+## Architecture and Component-Level Diagrams
+
+![Architecture Diagram](https://imgur.com/a/3uBrJma)
