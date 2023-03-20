@@ -1,6 +1,6 @@
 # This page contains the UML diagrams as defined in the requirements for this project.
 
-## # Scenario-Based Modeling: Use Case Diagrams
+## ~ Scenario-Based Modeling: Use Case Diagrams
 
 **Customer Use Case Diagram**
 
@@ -14,9 +14,9 @@
 
 ![Admin Use Case Diagram](https://i.imgur.com/ber262p.png)
 
-## Class-Based Modeling: UML Class Diagram
+## ~ Class-Based Modeling: UML Class Diagram
 
-## Functional-Modeling: UML Sequence Diagrams
+## ~ Functional-Modeling: UML Sequence Diagrams
 
 ### Customer Sequence Diagrams
 
@@ -72,9 +72,9 @@
 
 ![Seller Sequence Diagram C3](https://imgur.com/KNIwVjA.png)
 
-## Behavioral-Modeling: UML State and Activity Diagrams
+## ~ Behavioral-Modeling: UML State and Activity Diagrams
 
-## Architecture and Component-Level Diagrams
+## ~ Architecture and Component-Level Diagrams
 
 **Architecture Diagram - Django MVT**
 
