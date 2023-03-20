@@ -98,6 +98,8 @@
 
 **B3 - Shopping Cart**
 
+![Customer State Diagram B3](https://imgur.com/a/Y1e5Hsr.png)
+
 **B4 - 'Save for Later'**
 
 **B5 - Editing User Information**
