@@ -74,6 +74,66 @@
 
 ## ~ Behavioral-Modeling: UML State and Activity Diagrams
 
+### Admin State Diagrams
+
+**A1 - Approving/Blocking User Accounts**
+
+**A2 - Approving/Removing Products**
+
+**A3 - Overseeing User Actions**
+
+### Admin Activity Diagrams
+
+**A1 - Approving/Blocking User Accounts**
+
+**A2 - Approving/Removing Products**
+
+**A3 - Overseeing User Actions**
+
+### Customer State Diagrams
+
+**B1 - Account Creation**
+
+**B2 - Log-in/Log-out**
+
+**B3 - Shopping Cart**
+
+**B4 - 'Save for Later'**
+
+**B5 - Editing User Information**
+
+### Customer Activity Diagrams
+
+**B1 - Account Creation**
+
+**B2 - Log-in/Log-out**
+
+**B3 - Shopping Cart**
+
+**B4 - 'Save for Later'**
+
+**B5 - Editing User Information**
+
+### Seller State Diagrams
+
+**C1 - Posting/Removing Products**
+
+**C2 - Receiving Payments**
+
+**C3 - Setting Prices**
+
+**C4 - Setting Stock Numbers**
+
+### Seller Activity Diagrams
+
+**C1 - Posting/Removing Products**
+
+**C2 - Receiving Payments**
+
+**C3 - Setting Prices**
+
+**C4 - Setting Stock Numbers**
+
 ## ~ Architecture and Component-Level Diagrams
 
 **Architecture Diagram - Django MVT**
