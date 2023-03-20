@@ -15,4 +15,6 @@ This is an e-commerce website structured on HTML/CSS and Django, intended to mim
 ## Links:
 * [Group Meetings](../../wiki/Group-Meetings)
 
+* [UML Diagrams](../../wiki/UML-Diagrams)
+
 * [User Stories](../../wiki/User-Stories)
