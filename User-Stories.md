@@ -1,5 +1,5 @@
 # This Wiki includes information on user stories for the e-commerce website.
-## Admin User Stories
+## ~ Admin User Stories
 
 **A1 - Approving/Blocking User Accounts:** As an admin, I want to be able to approve/block user accounts, so that I can remove unwanted users from the site.
 
@@ -28,7 +28,7 @@ Task Breakdown:
 4. Admin requests to view user activity.
 5. If action is successful, display the user's activity to the admin. Otherwise, display an error to the admin.
 
-## Customer User Stories
+## ~ Customer User Stories
 
 **B1 - Account Creation:** As a customer, I want to create an account, so that I can use the site. 
  
@@ -68,7 +68,7 @@ Task Breakdown:
 2. Request new information.
 3. If new information is valid, is different than the old information, and does not already exist in the database, display success to the user. Otherwise, display an error explaining the reason the action failed (invalid, no change, or duplicate) to the user.
 
-## Seller User Stories
+## ~ Seller User Stories
 
 **C1 - Posting/Removing Products:** As a seller, I want to be able to post/remove products to/from my page.
 
