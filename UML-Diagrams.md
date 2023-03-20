@@ -1,6 +1,6 @@
 # This page contains the UML diagrams as defined in the requirements for this project.
 
-## __ Scenario-Based Modeling __ Use Case Diagrams
+## Scenario-Based Modeling: Use Case Diagrams
 
 ### Customer Use Case Diagram
 
@@ -14,9 +14,9 @@
 
 ![Admin Use Case Diagram](https://i.imgur.com/ber262p.png)
 
-## ** Class-Based Modeling ** UML Class Diagram
+## Class-Based Modeling: UML Class Diagram
 
-## Sequence Diagrams
+## Functional-Modeling: UML Sequence Diagrams
 
 ### Customer Sequence Diagrams
 
@@ -71,6 +71,8 @@ C2 - Approving/Removing Products
 C3 - Overseeing User Actions
 
 ![Seller Sequence Diagram C3](https://imgur.com/KNIwVjA.png)
+
+## Behavioral-Modeling: UML State and Activity Diagrams
 
 ## Architecture and Component-Level Diagrams
 
