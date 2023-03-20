@@ -77,4 +77,5 @@ Architecture Diagram - Django MVT
 ![Architecture Diagram](https://i.imgur.com/cuHmGow.png)
 
 Component-Level Diagram
+
 ![Component-Level Diagram](https://i.imgur.com/v2m1frj.png)
