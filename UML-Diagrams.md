@@ -1,6 +1,6 @@
 # This page contains the UML diagrams as defined in the requirements for this project.
 
-## Use Case Diagrams
+## ** Scenario-Based Modeling** Use Case Diagrams
 
 ### Customer Use Case Diagram
 
@@ -13,6 +13,8 @@
 ### Admin Use Case Diagram
 
 ![Admin Use Case Diagram](https://i.imgur.com/ber262p.png)
+
+## ** Class-Based Modeling ** UML Class Diagram
 
 ## Sequence Diagrams
 
