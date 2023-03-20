@@ -2,7 +2,7 @@
 
 ## Scenario-Based Modeling: Use Case Diagrams
 
-### Customer Use Case Diagram
+** Customer Use Case Diagram **
 
 ![Customer Use Case Diagram](https://i.imgur.com/BOYHZHI.png)
 
