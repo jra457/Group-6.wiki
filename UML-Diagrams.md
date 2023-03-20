@@ -10,7 +10,7 @@
 
 ![Seller Use Case Diagram](https://i.imgur.com/KE5vhaJ.png)
 
-### Admin Use Case Diagram
+**Admin Use Case Diagram**
 
 ![Admin Use Case Diagram](https://i.imgur.com/ber262p.png)
 
@@ -20,7 +20,7 @@
 
 ### Customer Sequence Diagrams
 
-A1 - Account Creation
+**A1 - Account Creation**
 
 ![Customer Sequence Diagram A1](https://imgur.com/evdSQZd.png)
 
