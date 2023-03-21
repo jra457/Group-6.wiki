@@ -98,8 +98,6 @@
 
 **B3 - Shopping Cart**
 
-(https://imgur.com/a/Y1e5Hsr)
-
 **B4 - 'Save for Later'**
 
 **B5 - Editing User Information**
@@ -111,6 +109,8 @@
 **B2 - Log-in/Log-out**
 
 **B3 - Shopping Cart**
+
+[Imgur](https://imgur.com/SU9VMao)
 
 **B4 - 'Save for Later'**
 
