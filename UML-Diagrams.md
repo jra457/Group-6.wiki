@@ -108,13 +108,23 @@
 
 **B1 - Account Creation**
 
+![image](https://user-images.githubusercontent.com/117658428/226507371-cbe54320-dac1-4f14-bd31-f1cf67adf80e.png)
+
 **B2 - Log-in/Log-out**
+
+![image](https://user-images.githubusercontent.com/117658428/226507406-4b9b1aeb-c850-400e-ab77-64554f50118d.png)
 
 **B3 - Shopping Cart**
 
+![image](https://user-images.githubusercontent.com/117658428/226507473-f7c2eea0-ad99-4d03-904f-48010ba73138.png)
+
 **B4 - 'Save for Later'**
 
+![image](https://user-images.githubusercontent.com/117658428/226507527-986eae1c-19bd-4db3-b306-57d58d81a887.png)
+
 **B5 - Editing User Information**
+
+![image](https://user-images.githubusercontent.com/117658428/226507567-26c6998b-9eaf-4ec4-bda8-dbcfa5e0c531.png)
 
 ### Seller State Diagrams
 
@@ -130,11 +140,19 @@
 
 **C1 - Posting/Removing Products**
 
+![image](https://user-images.githubusercontent.com/117658428/226507630-a7eecdd1-8798-4127-b68f-5f17444968c9.png)
+
 **C2 - Receiving Payments**
+
+![image](https://user-images.githubusercontent.com/117658428/226507664-28cffdd7-981f-428e-9ff2-a083b42018df.png)
 
 **C3 - Setting Prices**
 
+![image](https://user-images.githubusercontent.com/117658428/226507701-086a2e6f-8b1b-4f98-9c38-abef33319e1d.png)
+
 **C4 - Setting Stock Numbers**
+
+![image](https://user-images.githubusercontent.com/117658428/226507733-d1a83936-8eff-481c-99c2-1160cccb8652.png)
 
 ## ~ Architecture and Component-Level Diagrams
 
