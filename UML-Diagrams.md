@@ -16,6 +16,8 @@
 
 ## ~ Class-Based Modeling: UML Class Diagram
 
+![UML Class Diagram](https://i.imgur.com/sY940cP.png)
+
 ## ~ Functional-Modeling: UML Sequence Diagrams
 
 ### Admin Sequence Diagrams
