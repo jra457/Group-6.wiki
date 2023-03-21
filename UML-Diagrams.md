@@ -98,7 +98,7 @@
 
 **B3 - Shopping Cart**
 
-![Customer State Diagram B3](https://imgur.com/a/Y1e5Hsr.png)
+(https://imgur.com/a/Y1e5Hsr)
 
 **B4 - 'Save for Later'**
 
