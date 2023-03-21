@@ -80,9 +80,15 @@
 
 **A1 - Approving/Blocking User Accounts**
 
+![image](https://user-images.githubusercontent.com/117658428/226513059-95542577-b28e-400f-ba1a-eaaf0c2ee6e4.png)
+
 **A2 - Approving/Removing Products**
 
+![image](https://user-images.githubusercontent.com/117658428/226513087-b877784f-024e-4d79-a157-a5ac0f08162a.png)
+
 **A3 - Overseeing User Actions**
+
+![image](https://user-images.githubusercontent.com/117658428/226513120-153c78e9-809e-4849-a23a-1a9ebc5ccf16.png)
 
 ### Admin Activity Diagrams
 
@@ -102,7 +108,11 @@
 
 **B1 - Account Creation**
 
+![image](https://user-images.githubusercontent.com/117658428/226513172-4c028e05-8eb5-4430-8d41-52ebf777a212.png)
+
 **B2 - Log-in/Log-out**
+
+![image](https://user-images.githubusercontent.com/117658428/226513196-6e8ef15f-3c45-4514-bb30-f4786c4000f0.png)
 
 **B3 - Shopping Cart**
 
@@ -110,7 +120,11 @@
 
 **B4 - 'Save for Later'**
 
+![image](https://user-images.githubusercontent.com/117658428/226513228-44518c27-68a6-4d63-972a-c5de682b2809.png)
+
 **B5 - Editing User Information**
+
+![image](https://user-images.githubusercontent.com/117658428/226513246-8a39b3f5-ffcd-4630-9147-2c561b7a105b.png)
 
 ### Customer Activity Diagrams
 
@@ -138,11 +152,19 @@
 
 **C1 - Posting/Removing Products**
 
+![image](https://user-images.githubusercontent.com/117658428/226513299-e4185754-bbfd-4f29-b949-7f1cce8581ac.png)
+
 **C2 - Receiving Payments**
+
+![image](https://user-images.githubusercontent.com/117658428/226513331-63dff5bb-7637-4da8-915f-9d7faf260514.png)
 
 **C3 - Setting Prices**
 
+![image](https://user-images.githubusercontent.com/117658428/226513363-b8d76bb6-9454-46fe-9c95-903a2796318d.png)
+
 **C4 - Setting Stock Numbers**
+
+![image](https://user-images.githubusercontent.com/117658428/226513387-22317418-5a0e-4ff6-b558-45f2b288901a.png)
 
 ### Seller Activity Diagrams
 
