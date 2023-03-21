@@ -86,9 +86,15 @@
 
 **A1 - Approving/Blocking User Accounts**
 
+![image](https://user-images.githubusercontent.com/117658428/226509595-2aaaf0ed-1500-4f27-aa42-b79d82b92cbc.png)
+
 **A2 - Approving/Removing Products**
 
+![image](https://user-images.githubusercontent.com/117658428/226509635-768bd651-5104-4b64-a34c-dc0461ae9328.png)
+
 **A3 - Overseeing User Actions**
+
+![image](https://user-images.githubusercontent.com/117658428/226509665-9690d860-f4bb-4e13-a2d5-e71bfa22ffdc.png)
 
 ### Customer State Diagrams
 
