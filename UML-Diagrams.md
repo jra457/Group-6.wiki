@@ -110,8 +110,6 @@
 
 **B3 - Shopping Cart**
 
-!(https://imgur.com/SU9VMao.png)
-
 **B4 - 'Save for Later'**
 
 **B5 - Editing User Information**
