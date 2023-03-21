@@ -98,7 +98,7 @@
 
 **B3 - Shopping Cart**
 
-https://imgur.com/y5vWlcS
+![image](https://user-images.githubusercontent.com/117658428/226494870-e86305d6-af46-4dd8-9611-d9939e00c94c.png)
 
 **B4 - 'Save for Later'**
 
