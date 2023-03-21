@@ -110,7 +110,7 @@
 
 **B3 - Shopping Cart**
 
-[Imgur](https://imgur.com/SU9VMao)
+!(https://imgur.com/SU9VMao.png)
 
 **B4 - 'Save for Later'**
 
