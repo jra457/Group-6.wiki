@@ -33,3 +33,6 @@ We worked on use case diagrams. UML class diagrams UML sequence diagrams, UML st
 ## March 7, 6:30PM-8:20PM
 
 We completed the task breakdowns and worked on the architectural diagrams.
+
+## March 21, 6:30PM-8:20PM
+
