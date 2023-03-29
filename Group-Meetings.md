@@ -38,6 +38,6 @@ We completed the task breakdowns and worked on the architectural diagrams.
 
 We began the website framework.
 
-## March 28, 6:30PM-8:20PM
+## March 28, 6:30PM-8:00PM
 
 We got the website framework to a state where it could run.
