@@ -41,3 +41,7 @@ We began the website framework.
 ## March 28, 6:30PM-8:00PM
 
 We got the website framework to a state where it could run.
+
+## April 4, 6:30PM-7:30PM
+
+We worked on the website framework, got the login function working, and worked on documentation.
