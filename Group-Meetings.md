@@ -46,6 +46,6 @@ We got the website framework to a state where it could run.
 
 We worked on the website framework, got the login function working, and worked on documentation.
 
-## April 11, 6:30PM-7:00PM
+## April 11, 6:30PM-7:30PM
 
 We spoke with the TA about the current status of the application and writing test cases.
