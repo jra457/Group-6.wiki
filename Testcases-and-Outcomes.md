@@ -21,4 +21,5 @@ PASS
 
 ## Logout
 1. Give test login to 
-## Seller
+
+# Seller
