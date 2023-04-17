@@ -65,7 +65,7 @@ PASS
 10. Assert equal to ensure correct cart price
 11. Finish order
 
-#Customer
+# Customer
 
 ## Customer Creation
 1. Create customer model
