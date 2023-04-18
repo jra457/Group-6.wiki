@@ -49,3 +49,7 @@ We worked on the website framework, got the login function working, and worked o
 ## April 11, 6:30PM-7:30PM
 
 We spoke with the TA about the current status of the application and writing test cases.
+
+## April 18, 6:30PM-7:30PM
+
+We demoed our website to the TA and began working on our Sprint 4 issues (completing payment transactions, completing admin framework, etc).
